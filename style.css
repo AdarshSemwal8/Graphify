@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Fira+Code&display=swap');
+
+:root {
+    --bg: #f8fafc; --text: #0f172a; --sec: #64748b;
+    --glass: rgba(255, 255, 255, 0.7); --border: rgba(0, 0, 0, 0.05);
+}
+
+.theme-dark {
+    --bg: #050505; --text: #ffffff; --sec: rgba(255, 255, 255, 0.4);
+    --glass: rgba(255, 255, 255, 0.03); --border: rgba(255, 255, 255, 0.1);
+}
+
+body { 
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+    background-color: var(--bg); color: var(--text);
+    transition: background-color 0.5s ease;
+    margin: 0; padding: 0;
+}
+
+.glass { background: var(--glass); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--border); }
+.glass-strong { background: var(--glass); backdrop-filter: blur(40px); -webkit-backdrop-filter: blur(40px); border: 1px solid var(--border); }
+
+.nav-item { color: var(--sec); transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+.nav-item.active { color: #3b82f6; transform: translateY(-5px) scale(1.1); }
+
+@keyframes pageSpring {
+    0% { opacity: 0; transform: scale(0.96) translateY(15px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+.animate-page { animation: pageSpring 0.5s cubic-bezier(0.2, 1, 0.2, 1) forwards; }
+
+canvas { touch-action: none; cursor: crosshair; display: block; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

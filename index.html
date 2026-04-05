@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Graphify Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="theme-dark h-screen overflow-hidden antialiased select-none">
+
+    <div id="toast" class="fixed top-8 left-1/2 -translate-x-1/2 z-[100] px-6 py-3 rounded-2xl glass-strong border opacity-0 translate-y-[-20px] transition-all duration-500 pointer-events-none text-sm font-bold text-white bg-blue-600 shadow-2xl"></div>
+
+    <main id="app-mount" class="h-full w-full overflow-hidden relative z-10"></main>
+
+    <nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[92%] max-w-md glass border rounded-[2.5rem] px-2 py-3 flex justify-between items-center z-50 shadow-2xl">
+        <div class="flex-1 flex justify-center"><button onclick="navigate('home')" class="nav-item p-2" data-tab="home"><i data-lucide="home"></i></button></div>
+        <div class="flex-1 flex justify-center"><button onclick="navigate('explore')" class="nav-item p-2" data-tab="explore"><i data-lucide="compass"></i></button></div>
+        
+        <div class="flex-1 flex justify-center">
+            <button onclick="navigate('create')" class="bg-blue-600 text-white flex items-center justify-center w-14 h-11 rounded-[16px] -translate-y-5 shadow-lg shadow-blue-600/40 active:scale-90 transition-all">
+                <i data-lucide="plus" stroke-width="3"></i>
+            </button>
+        </div>
+        
+        <div class="flex-1 flex justify-center"><button onclick="navigate('library')" class="nav-item p-2" data-tab="library"><i data-lucide="bookmark"></i></button></div>
+        <div class="flex-1 flex justify-center"><button onclick="navigate('profile')" class="nav-item p-2" data-tab="profile"><i data-lucide="user"></i></button></div>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
